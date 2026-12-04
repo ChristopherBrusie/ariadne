@@ -2,9 +2,9 @@
 
 Real-Time Semantic-Aware Drone Navigation in Unknown Spaces
 
-[![Project video: ARIADNE flight around a person](assets/video_thumbnail.jpg)](https://youtu.be/KVxKMeba8ro)
+[![Project video: ARIADNE flight around a person](assets/video_thumbnail.jpg)](https://youtu.be/hPfhdXfIUyM)
 
-▶ **[Watch Video](https://youtu.be/KVxKMeba8ro)**
+▶ **[Watch Video](https://youtu.be/hPfhdXfIUyM)**
 
 This is a novel navigation stack for the Quanser QDrone 2 platform.
 
